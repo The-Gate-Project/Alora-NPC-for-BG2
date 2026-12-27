@@ -42,7 +42,7 @@ ALWAYS
 	 *    No exception, everything needs to be converted                                             *
 	 *    setup.tra contains in game texts as well as installation texts and need to be converted    *
 	 * --------------------------------------------------------------------------------------------- */
-		ACTION_DEFINE_ARRAY cm#noconvert BEGIN END
+		ACTION_DEFINE_ARRAY cm#noconvert BEGIN install END
 		// any tra files used in LANGUAGE need to be reloaded after UTF-8 conversion
 		ACTION_DEFINE_ARRAY cm#reload BEGIN setup END
 
@@ -84,7 +84,10 @@ LANGUAGE ~Polish (by Aristo)~
          ~polish~
          ~alora/lang/polish/setup.tra~
 
-
+LANGUAGE ~Simplified Chinese~
+         ~schinese~
+         ~alora/lang/schinese/setup.tra~
+         ~alora/lang/schinese/install.tra~
 /* ==================== *
  *  Alora NPC for BGII  *
  * ==================== */
